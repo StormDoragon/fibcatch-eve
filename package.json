@@ -1,0 +1,35 @@
+{
+  "name": "fibcatch-eve",
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#*": "./agent/*",
+    "#evals/*": "./evals/*"
+  },
+  "scripts": {
+    "build": "eve build",
+    "deploy": "eve deploy",
+    "dev": "eve dev",
+    "eval": "eve eval",
+    "start": "eve start",
+    "typecheck": "tsc",
+    "demo": "node scripts/demo.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@vercel/connect": "2.9.2",
+    "ai": "^7.0.172",
+    "eve": "^1.9.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.x",
+    "just-bash": "^3.6.2",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": "26.x"
+  },
+  "description": "An eve agent that checks an AI agent's final answer against what its tools really returned.",
+  "license": "MIT"
+}
